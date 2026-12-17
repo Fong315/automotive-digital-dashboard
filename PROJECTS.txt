@@ -1,0 +1,155 @@
+01Can_Test/MDK-ARM/01Can_Test.uvprojx STM32F103C8 0
+02Can_Test_Ok/MDK-ARM/01Can_Test.uvprojx STM32F103C8 0
+03Can_DHT11/MDK-ARM/01Can_Test.uvprojx STM32F103ZE 0
+04Can_DHT11_OLED/MDK-ARM/01Can_Test.uvprojx STM32F103ZE 1
+   ../OLED/oled.c
+05Can_DHT11_OLED_IT/MDK-ARM/01Can_Test.uvprojx STM32F103ZE 1
+   ../OLED/oled.c
+06Can_DHT11_OLED_Filter/MDK-ARM/01Can_Test.uvprojx STM32F103ZE 1
+   ../OLED/oled.c
+07Can_DHT11_OLED_Loop/MDK-ARM/01Can_Test.uvprojx STM32F103ZE 1
+   ../OLED/oled.c
+08Ymodem_Bootloader/MDK-ARM/bootloader.uvprojx STM32F103ZE 0
+09Ymodem_APP/MDK-ARM/app.uvprojx STM32F103ZE 0
+10Can_DHT11_OLED_IAP/MDK-ARM/01Can_Test.uvprojx STM32F103ZE 1
+   ../OLED/oled.c
+12LCD_Display/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 2
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+13LCD_Display_Touch/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 3
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+15LCD_Display_Touch_Lvgl/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+16LCD_Display_Lvgl/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+17LCD_Display_Touch_Lvgl/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+18LCD_Lvgl_Ok/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+20STM32_Lvgl_sql_test/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+22STM32_Lvgl_DHT11/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+24Lvgl_Dashboard/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 11
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+   ../midware/ui/images/ui_img_942215904.c
+   ../midware/ui/images/ui_img_1601502596.c
+   ../midware/ui/images/ui_img_light_png.c
+   ../midware/ui/images/ui_img_safety_belt_png.c
+   ../midware/ui/images/ui_img_temp_gray_png.c
+   ../midware/ui/images/ui_img_turn_light_png.c
+25Lvgl_Dashboard _Flashok/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 11
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+   ../midware/ui/images/ui_img_942215904.c
+   ../midware/ui/images/ui_img_1601502596.c
+   ../midware/ui/images/ui_img_light_png.c
+   ../midware/ui/images/ui_img_safety_belt_png.c
+   ../midware/ui/images/ui_img_temp_gray_png.c
+   ../midware/ui/images/ui_img_turn_light_png.c
+26Can_Recv/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 11
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+   ../midware/ui/images/ui_img_942215904.c
+   ../midware/ui/images/ui_img_1601502596.c
+   ../midware/ui/images/ui_img_light_png.c
+   ../midware/ui/images/ui_img_safety_belt_png.c
+   ../midware/ui/images/ui_img_temp_gray_png.c
+   ../midware/ui/images/ui_img_turn_light_png.c
+27C8T6_Send/MDK-ARM/27C8T6_Send.uvprojx STM32F103C8 0
+28Can_Recv_Ok/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 11
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+   ../midware/ui/images/ui_img_942215904.c
+   ../midware/ui/images/ui_img_1601502596.c
+   ../midware/ui/images/ui_img_light_png.c
+   ../midware/ui/images/ui_img_safety_belt_png.c
+   ../midware/ui/images/ui_img_temp_gray_png.c
+   ../midware/ui/images/ui_img_turn_light_png.c
+29C8T6_Send_OK/MDK-ARM/27C8T6_Send.uvprojx STM32F103C8 0
+31usb_tool/MDK-ARM/usb_tool.uvprojx STM32F103C8 1
+   ../iso_tpif/isotp.c
+32Car_APP/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 11
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+   ../midware/ui/images/ui_img_942215904.c
+   ../midware/ui/images/ui_img_1601502596.c
+   ../midware/ui/images/ui_img_light_png.c
+   ../midware/ui/images/ui_img_safety_belt_png.c
+   ../midware/ui/images/ui_img_temp_gray_png.c
+   ../midware/ui/images/ui_img_turn_light_png.c
+33DHT11_APP/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+34Bootloader/MDK-ARM/bootloader.uvprojx STM32F103ZE 1
+   ../iso_tpif/isotp.c
+35C8T6_Send_Faker/MDK-ARM/27C8T6_Send.uvprojx STM32F103C8 0
+36666666last/29C8T6_Send_OK/MDK-ARM/27C8T6_Send.uvprojx STM32F103C8 0
+36666666last/31usb_tool/MDK-ARM/usb_tool.uvprojx STM32F103C8 1
+   ../iso_tpif/isotp.c
+36666666last/32Car_APP/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 11
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+   ../midware/ui/images/ui_img_942215904.c
+   ../midware/ui/images/ui_img_1601502596.c
+   ../midware/ui/images/ui_img_light_png.c
+   ../midware/ui/images/ui_img_safety_belt_png.c
+   ../midware/ui/images/ui_img_temp_gray_png.c
+   ../midware/ui/images/ui_img_turn_light_png.c
+36666666last/33DHT11_APP/MDK-ARM/12LCD_Display.uvprojx STM32F103ZE 5
+   ../BSP/LCD/lcd.c
+   ../BSP/LCD/lcd_init.c
+   ../BSP/TOUCH/touch.c
+   ../midware/lvgl/src/extra/libs/gif/gifdec.c
+   ../midware/lvgl/src/font/lv_font_simsun_16_cjk.c
+36666666last/34Bootloader/MDK-ARM/bootloader.uvprojx STM32F103ZE 1
+   ../iso_tpif/isotp.c
+{'resolved': 9, 'partial': 25}
